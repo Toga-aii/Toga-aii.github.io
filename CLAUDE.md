@@ -53,7 +53,9 @@ Une première version a été générée avec Emergent ; je la retravaille pour 
 
 ## Règles
 
-- Garder le style actuel : thème sombre, couleur d'accent orange. Ne change pas le design global sans me montrer avant.
+- Garder le style actuel : thème spatial noir et orange (polices Space Grotesk + Sora, cartes semi-transparentes).
+  Le fond animé (étoiles, soleil et planètes, trou noir, étoiles filantes) est dessiné dans le `<canvas id="space">` par la fonction `space()` en bas de `index.html`.
+  Pas d'emojis : l'ambiance passe par les animations. Ne change pas le design global sans me montrer avant.
 - Garde les textes du site en français.
 - Les contenus manquants sont marqués « À compléter » : les remplir quand on me donne les infos.
 - Sur les captures, ne jamais montrer de noms de vraies personnes (les flouter).
