@@ -720,7 +720,7 @@ function revealSections(){
     const R = Math.min(w, h) * .32, tilt = .3, rh = R * .11, k = w < 700 ? .55 : 1;
     const cos = Math.cos(-.3), sin = Math.sin(-.3);
     const pts = disk.map(p => {
-      const ang = p.a + t * .0004 / Math.pow(p.r, 1.5);
+      const ang = p.a + t * .00012 / Math.pow(p.r, 1.5);   // vitesse x0.3 (avant : .0004)
       const gx = Math.cos(ang) * p.r * R, gy = Math.sin(ang) * p.r * R * tilt;
       return { p, x: cx + gx * cos - gy * sin, y: cy + gx * sin + gy * cos, back: gy < 0 };
     });
