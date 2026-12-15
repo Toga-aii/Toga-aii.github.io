@@ -13,7 +13,7 @@ Une première version a été générée avec Emergent ; je la retravaille pour 
 ## Structure
 
 - `index.html` : tout le site (HTML, CSS et JS dans un seul fichier).
-  Navigation par ancres (#) entre 8 pages : Accueil, Présentation, AP1, AP2,
+  Navigation par ancres (#) entre 8 pages : Accueil, Présentation, AP3, AP4,
   Stages, Veille technologique, Guide de bonne conduite, Contact.
   Les contenus (veille, compétences, guide…) sont dans des constantes JS (`VEILLE`, `COMP_PRO`, `GUIDE`…).
 - `img/` : captures du stage aux Thermes de Balaruc-les-Bains (format .webp).
@@ -57,7 +57,10 @@ Une première version a été générée avec Emergent ; je la retravaille pour 
   Le fond animé (étoiles, soleil et planètes, trou noir, étoiles filantes) est dessiné dans le `<canvas id="space">` par la fonction `space()` en bas de `index.html`.
   Pas d'emojis : l'ambiance passe par les animations. Ne change pas le design global sans me montrer avant.
 - Garde les textes du site en français.
-- Les contenus manquants sont marqués « À compléter » : les remplir quand on me donne les infos.
+- Les contenus manquants s'affichent « À venir » (petite orbite animée) : dans le code, c'est `TODO()` pour un champ,
+  `EMPTY('texte')` pour une carte entière et `PH('titre')` pour une image ou un document. Les remplacer quand on me donne les infos.
+  Si une case vide n'a pas de sens à l'écran (ex. LinkedIn), la masquer plutôt que d'afficher « À venir ».
+- Le site doit rester responsive : tester de 320 px à l'écran large, sans défilement horizontal.
 - Sur les captures, ne jamais montrer de noms de vraies personnes (les flouter).
 - Le site doit rester statique (pas de framework, pas de build) pour pouvoir être hébergé sur GitHub Pages.
 - Supprime le code mort laissé par la génération automatique quand tu le croises (en me le signalant).
